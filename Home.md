@@ -1,5 +1,5 @@
 # Proyecto Sistema de Monitorio ABC
-## Procesos de desarrollo ágil
+## Arquitecturas ágiles
 
 ***
 ## Integrantes
